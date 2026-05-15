@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+
+    <!-- CSS LINK (VERY IMPORTANT) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="nav">
+        <h2>My Portfolio</h2>
+        <div>
+            <a href="#" onclick="showPage('home')">Home</a>
+            <a href="#" onclick="showPage('about')">About</a>
+            <a href="#" onclick="showPage('projects')">Projects</a>
+            <a href="#" onclick="showPage('certificates')">Certificates</a>
+            <a href="#" onclick="showPage('contact')">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="page active">
+    <h1>Welcome to my Portfolio</h1>
+    <p>Hello! I am Prachi Padwal </p>
+    <p>This is my digital portfolio</p>
+    <p>A passionate CSE (AI-ML) student </p>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="page">
+    <h1>About Me</h1>
+    <p>I am a student pursuing AI-ML at MIT AOE College</p>
+    <p>Name: Prachi Deepak Padwal</p>
+
+    <h2>Hobbies</h2>
+    <p>Drawing</p>
+    <p>Singing</p>
+    <p>Learning new Things</p>
+
+    <h2>Skills</h2>
+    <ul>
+        <li>Sketching</li>
+        <li>Data analysis</li>
+        <li>Problem Solving</li>
+        <li>Basic computer Languages HTML,Pyton</li>
+    </ul>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="page">
+    <h1>Projects</h1>
+
+    <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>A personal website to showcase my skills.</p>
+        <a href="https://prachipadwal2007-byte.github.io/Digital-Portfolio/">View Project</a>
+    </div>
+
+    <div class="project">
+        <h3>Power BI Dashboard</h3>
+        <p>Created data visualization dashboards.</p>
+        <a href="https://app.powerbi.com/links/JB_F2ObZKb?ctid=7e394fc8-4b86-4cfe-810e-43f86f8bec47&pbi_source=linkShare" target="_blank">View Project</a>
+    </div>
+
+    <div class="project">
+        <h3>Smart Patient Monitoring system</h3>
+        <p>A basic system to monitor Patient data.</p>
+        <a href="https://app-88xl4gpnur5u.appmedo.com?s=s">View Project</a>
+    </div>
+</section>
+<!-- CERTIFICATES -->
+<section id="certificates" class="page">
+
+    <h1>My Certificates</h1>
+
+    <!-- FIRST ROW -->
+
+    <div class="certificate-gallery">
+
+        <div class="certificate">
+            <h3>Cisco Essential1 Certificate</h3>
+        </div>
+
+        <div class="certificate">
+            <h3>Cisco Essential2 Certificate</h3>
+        </div>
+
+        <div class="certificate">
+            <h3>IBM Certificate</h3>
+        </div>
+
+        <div class="certificate">
+            <h3>NASSCOM Certificate</h3>
+        </div>
+
+    </div>
+
+    <!-- SECOND ROW TITLE -->
+
+    <h2 class="certificate-heading">
+        Anthropic Certificates
+    </h2>
+
+    <!-- SECOND ROW -->
+
+    <div class="certificate-gallery">
+
+        <div class="certificate">
+            <h3>Claude 101</h3>
+        </div>
+
+        <div class="certificate">
+            <h3>AI Fluency: Framework & Foundations</h3>
+        </div>
+
+        <div class="certificate">
+            <h3>AI Fluency For Students</h3>
+        </div>
+
+        <div class="certificate">
+            <h3>AI Fluency For Nonprofits</h3>
+        </div>
+
+    </div>
+
+    <!-- ONE BUTTON -->
+
+    <div class="certificate-button">
+
+        <a href="https://github.com/prachipadwal2007-byte/Certificates.git" target="_blank">
+            View Certificates
+        </a>
+
+    </div>
+
+</section>
+
+
+<section id="contact" class="page">
+    <h1>Contact Me</h1>
+
+    <div> class="contact-box"
+        <p><b>Email:</b> prachi@gmail.com</p>
+        <p><b>Phone:</b> 9359834002</p>
+        <p><b>Location:</b> Pune, India</p>
+
+        <form action="https://formspree.io/f/xlgavgze" method="POST">
+
+    <input type="text" name="name" placeholder="Your Name" required><br>
+
+    <input type="email" name="email" placeholder="Your Email" required><br>
+
+    <textarea name="message" placeholder="Message" required></textarea><br>
+
+    <input type="hidden" name="_captcha" value="false">
+
+    <button type="submit">Send</button>
+
+</form>
+    </div>
+</section>
+
+<script>
+function showPage(pageId) {
+    let pages = document.querySelectorAll(".page");
+    pages.forEach(p => p.classList.remove("active"));
+    document.getElementById(pageId).classList.add("active");
+}
+</script>
+
+</body>
+</html>

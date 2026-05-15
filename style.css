@@ -1,0 +1,186 @@
+/* BODY */
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #000;
+    color: white;
+}
+
+/* NAVBAR */
+/* NAVBAR FINAL FIX */
+.nav {
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    background: black;
+    box-shadow: 0 0 15px #00aaff;
+    position: relative;
+}
+
+/*  Buttons LEFT */
+.nav div {
+    position: absolute;
+    left: 20px;
+}
+
+/*  Title PERFECT CENTER */
+.nav h2 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Links */
+.nav a {
+    margin: 10px;
+    color: #00aaff;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    text-shadow: 0 0 10px #00aaff;
+}
+
+/* PAGE */
+.page {
+    display: none;              /* default hide */
+    height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.active {
+    display: flex;   
+}
+
+/* PROJECT */
+.project {
+    background: rgba(255,255,255,0.05);
+    margin: 15px auto;
+    padding: 20px;
+    width: 60%;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00aaff;
+}
+
+/* FORM */
+input, textarea {
+    width: 60%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    padding: 10px 20px;
+    background: #00aaff;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    box-shadow: 0 0 10px #00aaff;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .project {
+        width: 90%;
+    }
+
+    input, textarea {
+        width: 90%;
+    }
+}
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    text-align: center;
+    padding: 8px;
+    background: rgba(0,0,0,0.5);
+    font-size: 18px;  
+    font-weight: 500;  
+}
+/* CERTIFICATES */
+
+.certificate-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 90%;
+    margin-top: 30px;
+}
+
+.certificate {
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.certificate:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00aaff;
+}
+
+.certificate h3 {
+    color: #00aaff;
+}
+
+.certificate-heading {
+    margin-top: 50px;
+    color: #00aaff;
+    text-align: center;
+}
+
+/* BUTTON */
+
+.certificate-button {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.certificate-button a {
+    text-decoration: none;
+    background: #00aaff;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+.certificate-button a:hover {
+    box-shadow: 0 0 15px #00aaff;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .certificate-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
